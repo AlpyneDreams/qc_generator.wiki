@@ -6,7 +6,7 @@
 
 2. Click on <kbd>Find Engine Path</kbd> in the **QC Generator** section of the **Properties Editor**'s **Scene** tab.
 
-**Note**: This button will only work seamlessly if your blend file is in a folder like `<root>/content/<game>/<whatever>`, where `<root>` is some arbitrary folder, `<game>` is the name of your game (e.g. `hl2`) and there exists a source engine game folder (the one that would contain `GameInfo.txt` in `<root>/game/<game>` and a bin folder with `studiomdl.exe` in `<root>/game/bin`.
+**Note**: This button will only work seamlessly if your blend file is in a folder like `<root>/content/<game>/<whatever>`, where `<root>` is some arbitrary folder, `<game>` is the name of your game (e.g. `hl2`) and there exists a source engine game folder (the one that would contain `GameInfo.txt`) in `<root>/game/<game>` and a bin folder with `studiomdl.exe` in `<root>/game/bin`.
 
 This will set the following options for Source Engine Export and QC Generator:
 
