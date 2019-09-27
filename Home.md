@@ -18,7 +18,7 @@ This will set the following options for Source Engine Export and QC Generator:
 
 3. Set up your SMD/DMX models with Blender Source tools an export them all.
 
-4. Set the parameters of your QC to generate and then click <kbd>Write QC</kbd>
+4. Set the parameters of your QC to generate, you can choose a model to be your collision model if desired, and then click <kbd>Write QC</kbd>
 
 5. If you have `Open in Text Editor` checked then the generated QC file will open in a Blender text editor. If there is no Blender text editor on your screen, the largest area (usually the 3D view) will be changed to a text editor.
 
