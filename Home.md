@@ -2,7 +2,7 @@
 
 #### Blender QC Generator requires that you also have [Blender Source Tools](https://steamreview.org/BlenderSourceTools/) installed!
 
-1. When you're done with your model, set up everything you want as a separate SMD/DMX in its own collection.
+1. When your model is ready, set up everything you want as a separate SMD/DMX in its own collection.
 
 2. Click on <kbd>Find Engine Path</kbd> in the **QC Generator** section of the **Properties Editor**'s **Scene** tab.
 
@@ -26,4 +26,4 @@ This will set the following options for Source Engine Export and QC Generator:
 
 7. You can then simply click on the QC file under the `Source Engine QC Compiles` section.
 
-8. Congratulations, you've just fully compiled an MDL file!
+8. Congratulations, you've just fully compiled a MDL file! Open HLMV to see how it looks.
