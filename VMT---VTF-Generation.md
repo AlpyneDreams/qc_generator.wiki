@@ -1,4 +1,4 @@
-![](https://owo.sh/6MB1yc9.png)
+![](https://quak.ovh/6MB1yc9.png)
 
 Click on the name of a texture to automatically run vtex with the correct output location for the VTF.
 
