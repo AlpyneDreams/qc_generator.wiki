@@ -12,9 +12,9 @@ This will set the following options for Source Engine Export and QC Generator:
 
 | Option           | Path                                                                                            |
 |------------------|-------------------------------------------------------------------------------------------------|
-| **Your .blend File** | `<root folder>\content\fstop\models\props_generic\television03\television03.blend` |
+| **Your .blend File** | `<root folder>\content\hl2mod\models\props_generic\television03\television03.blend` |
 | Engine Path      | `<root folder>\game\bin`                                                           |
-| Game Path        | `<root folder>\game\hl2`                                                         |
+| Game Path        | `<root folder>\game\hl2mod`                                                         |
 | MDL Name         | `props_generic\television03.mdl`                                                                |
 | CD Materials     | `models\props_generic`                                                                          |
 
